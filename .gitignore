@@ -1,0 +1,26 @@
+# Local secrets and environment-specific configuration.
+.env
+.env.*
+!.env.example
+
+# Local SQLite databases and journal/WAL/SHM sidecars.
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Generated exports and reports may contain personal match data.
+/export/
+
+# Virtual environments & OS/editor artifacts.
+.venv/
+venv/
+.DS_Store
+
+# Python caches and bytecode.
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/

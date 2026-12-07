@@ -1,0 +1,74 @@
+---
+title: "Informe de rendimiento de CS2"
+subtitle: "Periodo analizado: @@PERIOD@@"
+date: "@@DATE@@"
+lang: es
+format:
+  pdf:
+    pdf-engine: xelatex
+    toc: true
+    number-sections: true
+    colorlinks: true
+    geometry:
+      - margin=18mm
+    fontsize: 10pt
+---
+
+# Resumen ejecutivo
+
+@@EXECUTIVE@@
+
+Los indicadores describen las partidas guardadas localmente; no sustituyen una
+revision de demos y pueden estar limitados por la disponibilidad de datos de
+Leetify.
+
+El **Leetify Rating (LR)** esta centrado en cero: valores positivos indican un
+impacto superior al promedio y negativos, inferior. Este informe lo muestra en
+puntos LR (valor de la API multiplicado por 100), no como HLTV Rating, cuyo
+promedio suele expresarse alrededor de 1.0. En las estadisticas del perfil,
+Aim, Positioning y Utility conservan su escala de 0 a 100; los demas ratings se
+muestran en puntos LR.
+
+## Comparacion de ventanas
+
+@@RECENT_TABLE@@
+
+![Promedios de kills, deaths y asistencias por partida](charts/kda_promedio.png)
+
+# Resultados
+
+![Victorias, derrotas y empates](charts/resultados.png)
+
+## Rendimiento por mapa
+
+La tabla incluye mapas con al menos tres partidas para reducir conclusiones
+basadas en muestras muy pequeñas.
+
+@@MAP_TABLE@@
+
+![Porcentaje de victorias por mapa](charts/mapas.png)
+
+# Evolucion y perfil
+
+![Rating Leetify por partida y promedio movil de cinco partidas](charts/rating.png)
+
+## Indicadores de Steam y Leetify
+
+@@PROFILE_TABLE@@
+
+## Areas a revisar
+
+@@WEAK_TABLE@@
+
+# Calidad de los datos
+
+Las siguientes advertencias provienen de la ultima validacion del pipeline.
+
+@@VALIDATION_TABLE@@
+
+## Estadisticas por partida
+
+El archivo `leetify_matches.csv` contiene el detalle usado para este reporte,
+incluyendo resultado, score, kills, deaths, asistencias y rondas ganadas/perdidas.
+Los campos `leetify_rating_raw` y `leetify_rating_points` permiten distinguir el
+valor original de la API de su presentacion en puntos.
